@@ -9,6 +9,7 @@ configuration:
   ignorePatterns:
     - private
     - templates
+    - 99 templates
     - .obsidian
   theme:
     fontOrigin: googleFonts
